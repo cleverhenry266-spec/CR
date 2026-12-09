@@ -1,0 +1,203 @@
+/* ========================
+styling for navbar
+==========================*/
+/**{
+    border: 1px solid red;
+}*/
+.nav-list{
+    border: 1px white;
+    background-color: black;
+    margin-top: 0;
+    position: sticky;
+    top: 0;
+    height: 150px;
+    width: 1340px;
+    background: rgba(0, 0, 0, 0.25);
+}
+.nav-image{
+    width: 150px;
+    height: 149px;
+    background-color: red;
+    margin-left: 150px;
+}
+.list{
+    width: 800px;
+    height: 30px;
+    display: flex;
+    gap: 20px;
+    margin-left: 350px;
+    padding: 10px;
+    margin-top: -100px;
+}
+.list li{
+    text-decoration: underline none;
+    list-style: none;
+    float: right;
+}
+.list li a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.list li a:hover{
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-underline-offset: 69px;
+    text-decoration-thickness: 3px;
+}
+.list li a.active{
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-underline-offset: 69px;
+    text-decoration-thickness: 3px;
+}
+/*===============================
+styling for image header
+===============================*/
+.header_image{
+    height: 100vh;
+    /* background-position: center; */
+    width: 1340px;
+    margin-top: -150px;
+}
+/*=============================
+styling for compliment
+=============================*/
+.rich{
+    background-color: red;
+    margin-top: -17px;
+    width: 1340px;
+    height: 160px;
+}
+.rich h1{
+    text-align: center;
+    color: blue;
+    background-color: yellow;
+    width: 200px;
+    font-size: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+}
+.flour{
+    display: flex;
+    gap: 80px;
+    color: #bebe70;
+    margin-left: 200px;
+}
+.iop img{
+    width: 70px;
+}
+.iop p{
+    margin-top: -10px;
+}
+.qwe img{
+    width: 1100px;
+    margin-top: -120px;
+    padding: 100px;
+}
+.qwe{
+    background-color: yellow;
+    margin-top: -20px;
+    height: 720px;
+    width: 1340px;
+    align-items: center;
+}
+.qwe h1{
+    color: red;
+    text-align: center;
+    padding: 50px;
+}
+.news h1{
+    color: red;
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.news img{
+    width: 200px;
+}
+.asd{
+    display: flex;
+    gap: 80px;
+    margin-left: 200px;
+}
+.news{
+    margin-top: -17px;
+    width: 1340px;
+    height: 300px;
+}
+.bvn{
+    background-color: red;
+    width: 1340px;
+    height: 610px;
+    color: white;
+    text-align: center;
+}
+.bvn img{
+    width: 1000px;
+    height: 500px;
+}
+.jss2a{
+    background-color: white;
+    width: 1210px;
+    height: 300px;
+    padding: 60px;
+}
+.jss2a img{
+    width: 500px;
+    margin-top: 10px;
+}
+.jss2a h1{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-left: 650px;
+    margin-top: -300px;
+    font-size: 50px;
+}
+.jss2a p{
+    margin-left: 600px;
+    margin-top: -17px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    line-height: 40px;
+    font-size: 20px;
+}
+.pry{
+    background-color: yellow;
+    width: 1340px;
+    height: 300px;
+}
+.pry img{
+    width: 500px;
+    float: right;
+    margin-right: 100px;
+    margin-top: -200px;
+}
+.pry h1{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 300px;
+    font-size: 40px;
+}
+.pry p{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 300px;
+}
+footer{
+    background-color: red;
+    height: 70px;
+    margin-top: -20px; 
+    width: 1340px;
+}
+footer p{
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 30px;
+}
